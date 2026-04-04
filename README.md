@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi there, I'm Isuri!
 
-<!--
-**Deneth05/Deneth05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Profile Views
+![](https://komarev.com/ghpvc/?username=Deneth05&color=blue)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+I'm a *Final Year Software Engineering undergraduate at SLIIT*, focusing on:
+- 🌐 Web Development  
+- 🤖 AI-powered Applications  
+- 📱 Mobile App Development  
+
+I enjoy building innovative solutions and contributing to open source 🚀  
+I’m especially strong at *vibe coding* — quickly turning ideas into working solutions with clean and efficient code ⚡
+
+---
+
+## 💬 Ask Me About
+💻 Web Development | 📱 Mobile Apps | 🤖 AI Web Apps | ⚡ Rapid Prototyping (Vibe Coding)
+
+---
+
+## 🛠 Languages & Tools
+![Skills](https://skillicons.dev/icons?i=python,js,ts,java,html,css,c,cpp,php,kotlin,nodejs,express,nextjs,mongodb)
+
+## 🔥 GitHub Stats
+
+![GitHub Stats](https://github-readme-streak-stats.herokuapp.com/?user=Deneth05&theme=dark)
