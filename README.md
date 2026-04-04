@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Isuri!
+# 👋 Hi there, I'm Deneth Charuka!
 
 ## 📊 Profile Views
 ![](https://komarev.com/ghpvc/?username=Deneth05&color=blue)
