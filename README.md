@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5c4,100:7c3aed&height=200&section=header&text=Deneth%20Charuka&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Final%20Year%20SE%20%40%20SLIIT%20%7C%20Vibe%20Coder%20%E2%9A%A1&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5c4,100:7c3aed&height=200&section=header&text=Deneth%20Charuka&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Final%20Year%20SE%20%40%20SLIIT%20%7C%20%E2%9A%A1&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <!-- Profile Views Badge -->
 [![Profile Views](https://komarev.com/ghpvc/?username=Deneth05&color=00f5c4&style=flat-square&label=Profile+Views)](https://github.com/Deneth05)
